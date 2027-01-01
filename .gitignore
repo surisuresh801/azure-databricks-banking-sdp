@@ -1,0 +1,27 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Databricks local state and bundles
+.databricks/
+.bundle/
+*.log
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
